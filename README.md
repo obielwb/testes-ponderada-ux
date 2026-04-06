@@ -17,7 +17,7 @@
 
 ## 2. Tipo de teste
 
-**Tipo:** Teste de Visualização (Visualização de Dados).
+**Tipo:** Teste de Visualização
 
 **O que será testado:** A clareza, a eficácia cognitiva e a legibilidade da interface gráfica na hora de apresentar dados complexos. O teste focará na facilidade com que o operador consegue interpretar as comparações entre algoritmos e identificar geograficamente/logicamente a proveniência de cada recurso distribuído.
 
